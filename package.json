@@ -1,0 +1,31 @@
+{
+  "name": "vlayer-demo-express-api",
+  "version": "1.0.0",
+  "description": "Demo Express API for telehealth with intentional HIPAA violations",
+  "private": true,
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "scan": "npx vlayer scan ./src",
+    "scan:report": "npx vlayer scan ./src -f html -o hipaa-report.html",
+    "score": "npx vlayer score ./src"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "pg": "^8.11.0",
+    "jsonwebtoken": "^9.0.0",
+    "bcrypt": "^5.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0",
+    "@types/express": "^4.17.0",
+    "@types/pg": "^8.10.0",
+    "@types/jsonwebtoken": "^9.0.0",
+    "@types/bcrypt": "^5.0.0",
+    "@types/cors": "^2.8.0"
+  },
+  "keywords": ["vlayer", "hipaa", "demo", "healthcare", "compliance", "express", "telehealth"]
+}
