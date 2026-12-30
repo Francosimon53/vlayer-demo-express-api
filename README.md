@@ -15,13 +15,13 @@ npx verification-layer score ./src
 
 ## What the scanner finds
 
-Version 0.28.1 finds **62 problems** in `./src`, in four of its five categories:
+Version 0.28.1 finds **26 types of problem** in `./src`, in four of its five categories:
 
-| Category | Problems | Examples |
+| Category | Types | Examples |
 |----------|----------|----------|
-| Patient data exposed | 26 | Patient data in logs and in error messages |
-| Encryption | 7 | Hardcoded credentials, SSL turned off, a weak password hash |
-| Access control | 28 | SQL built by joining strings, CORS open to everyone, `SELECT *` |
+| Patient data exposed | 6 | Patient data in logs and in error messages |
+| Encryption | 4 | Hardcoded credentials, SSL turned off, a weak password hash |
+| Access control | 15 | SQL built by joining strings, CORS open to everyone, `SELECT *` |
 | Audit logging | 1 | No vulnerability scanning |
 
 ## Files
