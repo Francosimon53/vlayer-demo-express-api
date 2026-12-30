@@ -6,9 +6,9 @@
   "main": "src/index.ts",
   "scripts": {
     "dev": "ts-node src/index.ts",
-    "scan": "npx vlayer scan ./src",
-    "scan:report": "npx vlayer scan ./src -f html -o hipaa-report.html",
-    "score": "npx vlayer score ./src"
+    "scan": "npx verification-layer scan ./src",
+    "scan:report": "npx verification-layer scan ./src -f html -o hipaa-report.html",
+    "score": "npx verification-layer score ./src"
   },
   "dependencies": {
     "express": "^4.18.0",
